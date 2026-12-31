@@ -25,14 +25,13 @@ for skill in imported:
         errors.append(f"missing skill file: {rel}")
         continue
     body = path.read_text(encoding="utf-8")
-    if not body.startswith("---\\n") or not re.search(r"(?m)^name:\\s*\\S+", body):
+    if not body.startswith("---\n") or not re.search(r"(?m)^name:\s*\S+", body):
         errors.append(f"invalid or missing SKILL.md frontmatter/name: {rel}")
     if not skill.get("source_commit") or not skill.get("source_blob_sha"):
         errors.append(f"missing pinned provenance: {rel}")
     if skill.get("license") not in {"MIT", "Apache-2.0"}:
         errors.append(f"unrecognized or missing license metadata: {rel}")
 
-    # Check local references/assets explicitly named by each imported skill.
     for support in set(re.findall(r"(?<![A-Za-z0-9_-])(?:references|assets)/[A-Za-z0-9_./#-]+", body)):
         support = support.split("#", 1)[0].rstrip(".,)")
         if support and not (path.parent / support).is_file():
@@ -52,5 +51,5 @@ for source in sources.get("sources", []):
         errors.append(f"missing notice file: {notice_file}")
 
 if errors:
-    raise SystemExit("Validation failed:\\n" + "\\n".join(errors))
+    raise SystemExit("Validation failed:\n" + "\n".join(errors))
 print(f"Validation passed: {len(imported)} imported skills, {len(sources['sources'])} sources, local references present.")
