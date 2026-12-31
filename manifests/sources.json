@@ -1,0 +1,91 @@
+{
+  "version": "0.3.0",
+  "sources": [
+    {
+      "repository": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "ref": "master",
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "license": "MIT",
+      "license_file": "licenses/iart-motion-skills-LICENSE",
+      "skills": [
+        {
+          "source_path": "skills/animation-principles/SKILL.md",
+          "destination": "skills/motion/animation-principles/SKILL.md",
+          "blob_sha": "7234e0e4f64d4fbfb67eb56626b379c3a2eb584f"
+        },
+        {
+          "source_path": "skills/motion-art-direction/SKILL.md",
+          "destination": "skills/motion/motion-art-direction/SKILL.md",
+          "blob_sha": "70c5f92e106c0a2180f958488a4de245005f1f7e"
+        }
+      ]
+    },
+    {
+      "repository": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "url": "https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+      "ref": "main",
+      "commit": "9cea4b6e810e08edff0d89968aa9a26b53f175da",
+      "license": "MIT",
+      "license_file": "licenses/threejs-graphics-skills-LICENSE",
+      "skills": [
+        {
+          "source_path": "skills/threejs-skill-router/SKILL.md",
+          "destination": "skills/threejs/threejs-skill-router/SKILL.md",
+          "blob_sha": "8a46252385ebb1d7a1d5bba14490f17d3ff33ef6"
+        },
+        {
+          "source_path": "skills/threejs-visual-validation/SKILL.md",
+          "destination": "skills/threejs/threejs-visual-validation/SKILL.md",
+          "blob_sha": "5e00a28ac3a27f287c56ec12aa7632efa0d11042"
+        },
+        {
+          "source_path": "skills/threejs-exposure-color-grading/SKILL.md",
+          "destination": "skills/threejs/threejs-exposure-color-grading/SKILL.md",
+          "blob_sha": "26f95ae8c6ad24e1483b144aaf9f4b8112ec5cbe"
+        }
+      ]
+    },
+    {
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "ref": "main",
+      "commit": "87a50afff22be42be0deb8f60c85fac1189794e4",
+      "license": "Apache-2.0",
+      "license_file": "licenses/awesome-gamedev-skills-LICENSE",
+      "notice_file": "licenses/awesome-gamedev-skills-NOTICE",
+      "skills": [
+        {
+          "source_path": "router/SKILL.md",
+          "destination": "skills/gamedev/router/SKILL.md",
+          "blob_sha": "27ef3a58760ef8f1de3126d159e915546691489b"
+        },
+        {
+          "source_path": "skills/godot/godot-3d-essentials/SKILL.md",
+          "destination": "skills/gamedev/godot-3d-essentials/SKILL.md",
+          "blob_sha": "661cd70901abfd77f2fab7da8ac095d7e8506ee7"
+        },
+        {
+          "source_path": "skills/godot/godot-physics/SKILL.md",
+          "destination": "skills/gamedev/godot-physics/SKILL.md",
+          "blob_sha": "e89ae1973e8b617ac0784766a669560f389dffbf"
+        },
+        {
+          "source_path": "skills/disciplines/game-feel/SKILL.md",
+          "destination": "skills/gamedev/game-feel/SKILL.md",
+          "blob_sha": "50506ab2e2abba3393c9125e0dd412dbc52a1cc5"
+        },
+        {
+          "source_path": "skills/disciplines/camera-systems/SKILL.md",
+          "destination": "skills/gamedev/camera-systems/SKILL.md",
+          "blob_sha": "bc96fe97fed9ad8d896b02c84f99aaf5ca465ddd"
+        },
+        {
+          "source_path": "skills/disciplines/performance-optimization/SKILL.md",
+          "destination": "skills/gamedev/performance-optimization/SKILL.md",
+          "blob_sha": "8b88d3db9948a31113712e8b3b0fb111be469aaa"
+        }
+      ]
+    }
+  ]
+}
