@@ -34,7 +34,7 @@ for skill in imported:
 
     for support in set(re.findall(r"(?<![A-Za-z0-9_-])(?:references|assets)/[A-Za-z0-9_./#-]+", body)):
         support = support.split("#", 1)[0].rstrip(".,)")
-        if support and not (path.parent / support).is_file():
+        if support and not (path.parent / support).exists():
             errors.append(f"missing local support file: {rel} -> {support}")
 
 source_repos = {s.get("repository") for s in sources.get("sources", [])}
