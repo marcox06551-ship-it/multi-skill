@@ -131,6 +131,16 @@
       "license": "MIT",
       "status": "authored",
       "upstream": "openai/whisper"
+    },
+    {
+      "name": "humanizer",
+      "path": "skills/writing/humanizer/SKILL.md",
+      "source_repository": "blader/humanizer",
+      "source_commit": "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
+      "source_blob_sha": "d96f09988c566db5e7eb7fbdcaaae5692c9535e8",
+      "license": "MIT",
+      "status": "imported",
+      "note": "Use for natural narration drafts while preserving facts and the user's voice."
     }
   ]
 }
