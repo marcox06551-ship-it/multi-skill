@@ -25,6 +25,7 @@ The repository is agent-agnostic. Exact installation locations and auto-discover
 | Produce a narrated documentary | `skills/cinematic-film/SKILL.md` | Voiceover production, Whisper transcription |
 | Improve narration clarity and mix | `skills/audio/voiceover-production/SKILL.md` | Whisper transcription, cinematic-film sound workflow |
 | Transcribe interviews and time captions | `skills/audio/whisper-transcription/SKILL.md` | Voiceover production |
+| Make narration sound natural | `skills/writing/humanizer/SKILL.md` | Fact-check and voiceover production |
 
 ## Multi-agent operating model
 
@@ -68,7 +69,7 @@ GitHub Actions runs the same validator on pushes and pull requests.
 
 ## Licensing
 
-UCE-authored orchestration and validation files are MIT licensed. Imported third-party files remain under their original upstream licenses; see `licenses/` and `manifests/sources.json`. React Bits is recorded as external-install-only: use only components whose license/terms permit your use, and do not mirror Pro assets.
+UCE-authored orchestration and validation files are MIT licensed. Imported third-party files remain under their original upstream licenses; see `licenses/` and `manifests/sources.json`. React Bits is recorded as external-install-only: use only components whose license/terms permit your use, and do not mirror Pro assets. Remotion is external-install-only because its custom licence has eligibility and company-size conditions; review the upstream licence before use. OpenMontage is not imported because its AGPL-3.0 licence and large provider-dependent skill set need a separate deliberate adoption decision.
 
 ## Current status
 
