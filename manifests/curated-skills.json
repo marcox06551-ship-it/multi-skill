@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "skills": [
     {
       "name": "animation-principles",
@@ -107,6 +107,30 @@
       "status": "external-install-only",
       "install": "npx skills add DavidHDev/react-bits --skill react-bits",
       "note": "Use free components only; do not mirror Pro assets."
+    },
+    {
+      "name": "cinematic-film",
+      "path": "skills/cinematic-film/SKILL.md",
+      "source_repository": "Moh4696/cinematic-skill",
+      "source_commit": "bf435561c6203f90f971300efe952b68b5ec3417",
+      "source_blob_sha": "132766ea60a84bfc16aee3ee7e492f9ec74f6f20",
+      "license": "MIT",
+      "status": "imported"
+    },
+    {
+      "name": "voiceover-production",
+      "path": "skills/audio/voiceover-production/SKILL.md",
+      "source_repository": "UCE-authored",
+      "license": "MIT",
+      "status": "authored"
+    },
+    {
+      "name": "whisper-transcription",
+      "path": "skills/audio/whisper-transcription/SKILL.md",
+      "source_repository": "UCE-authored",
+      "license": "MIT",
+      "status": "authored",
+      "upstream": "openai/whisper"
     }
   ]
 }
