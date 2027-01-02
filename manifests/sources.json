@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "sources": [
     {
       "repository": "iart-ai/motion-skills",
@@ -86,6 +86,31 @@
           "blob_sha": "8b88d3db9948a31113712e8b3b0fb111be469aaa"
         }
       ]
+    },
+    {
+      "repository": "Moh4696/cinematic-skill",
+      "url": "https://github.com/Moh4696/cinematic-skill",
+      "ref": "main",
+      "commit": "bf435561c6203f90f971300efe952b68b5ec3417",
+      "license": "MIT",
+      "license_file": "licenses/cinematic-skill-LICENSE",
+      "skills": [
+        {
+          "source_path": "skills/cinematic-film/SKILL.md",
+          "destination": "skills/cinematic-film/SKILL.md",
+          "blob_sha": "132766ea60a84bfc16aee3ee7e492f9ec74f6f20"
+        }
+      ]
+    },
+    {
+      "repository": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "ref": "main",
+      "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "license": "MIT",
+      "license_file": "licenses/openai-whisper-LICENSE",
+      "skills": [],
+      "note": "Upstream project is referenced by an UCE-authored integration skill; Whisper source code and model weights are not vendored."
     }
   ]
 }
