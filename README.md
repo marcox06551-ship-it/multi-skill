@@ -1,6 +1,6 @@
 # Multi-Skill Creative Engineering (UCE)
 
-A curated, provenance-pinned specialist skill library for creative software, motion, interactive graphics, Three.js and game development. It uses a lead-orchestrator / bounded-specialist / independent-review workflow.
+A curated, provenance-pinned specialist skill library for creative engineering, documentary filmmaking, voiceover/audio production, motion, interactive graphics, Three.js and game development. It uses a lead-orchestrator / bounded-specialist / independent-review workflow.
 
 ## Quick start
 
@@ -8,7 +8,7 @@ A curated, provenance-pinned specialist skill library for creative software, mot
    `git clone https://github.com/marcox06551-ship-it/multi-skill.git`
 2. Open the repository in your coding agent or copy the skills your agent supports into its skill directory.
 3. Point the agent at the root `SKILL.md` and ask it to route a task. The orchestrator selects only the smallest relevant skill set.
-4. For game projects, start with `skills/gamedev/router/SKILL.md`. For Three.js, start with `skills/threejs/threejs-skill-router/SKILL.md`. For motion, start with the motion direction and principles skills.
+4. For game projects, start with `skills/gamedev/router/SKILL.md`. For Three.js, start with `skills/threejs/threejs-skill-router/SKILL.md`. For motion, start with the motion direction and principles skills. For documentary filmmaking, start with `skills/cinematic-film/SKILL.md`; for voiceover/audio quality, use `skills/audio/voiceover-production/SKILL.md`; for speech transcription, use `skills/audio/whisper-transcription/SKILL.md`.
 
 The repository is agent-agnostic. Exact installation locations and auto-discovery behavior depend on the coding agent. Do not assume that placing files in this repository automatically installs them into every agent.
 
@@ -22,6 +22,9 @@ The repository is agent-agnostic. Exact installation locations and auto-discover
 | 60 FPS target or stutter | GameDev router | Performance optimization |
 | Three.js scene polish | Three.js router | Visual validation, exposure/color grading |
 | Motion feels robotic | Animation principles | Motion art direction |
+| Produce a narrated documentary | `skills/cinematic-film/SKILL.md` | Voiceover production, Whisper transcription |
+| Improve narration clarity and mix | `skills/audio/voiceover-production/SKILL.md` | Whisper transcription, cinematic-film sound workflow |
+| Transcribe interviews and time captions | `skills/audio/whisper-transcription/SKILL.md` | Voiceover production |
 
 ## Multi-agent operating model
 
@@ -69,4 +72,4 @@ UCE-authored orchestration and validation files are MIT licensed. Imported third
 
 ## Current status
 
-Version 0.3.x includes 11 curated upstream skill entry points and their required supporting references, plus two reviewed Godot diagnostic scripts. The automated validator checks imported skill files, manifest metadata, licenses/notices and local support references. It does not establish that every technical recommendation is current, that every script behaves correctly in every project, or that the collection has passed a full security audit.
+Version 0.4.x includes 12 curated upstream skill entry points and their supporting references, plus UCE-authored voiceover production and Whisper integration skills and two reviewed Godot diagnostic scripts. The cinematic-film skill includes its project templates, reference guides and rendering/audio scripts. The automated validator checks imported skill files, manifest metadata, licenses/notices and local support references. It does not establish that every technical recommendation is current, that every script behaves correctly in every project, or that the collection has passed a full security audit.
